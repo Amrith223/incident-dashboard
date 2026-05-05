@@ -1,0 +1,4 @@
+fastapi
+uvicorn
+aioboto3
+python-dotenv
